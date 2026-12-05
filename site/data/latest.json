@@ -1,59 +1,60 @@
 {
-  "generated_at": "2026-12-05T07:44:57Z",
+  "generated_at": "2026-12-05T20:28:34Z",
   "objects": [
     {
       "badges": [
-        "close_approach",
-        "stale_scout_run"
+        "close_approach"
       ],
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.6726,
-        "observability": 0.2922,
+        "observability": 0.19,
         "pha": 0.0,
         "sparse": 0.0,
-        "urgency": 0.035
+        "urgency": 0.0308
       },
       "first_seen": "2026-11-22T19:38:44Z",
       "gate": 1.0,
       "missing": [],
       "objectName": "A11KcOp",
       "raw": {
-        "H": 28.5,
-        "Vmag": 21.3,
+        "H": 28.6,
+        "Vmag": 22.1,
         "arc": 188.18,
         "caDist": 0.96,
-        "dec": "-61",
-        "elong": 50.0,
+        "dec": "-59",
+        "elong": 44.0,
         "geocentricScore": 100,
         "ieoScore": 0,
-        "lastRun": "2026-12-02T15:32:00Z",
+        "lastRun": "2026-12-05T15:28:00Z",
         "moid": 0.002,
-        "nObs": 33,
+        "nObs": 36,
         "neo1kmScore": 0,
         "neoScore": 100,
         "objectName": "A11KcOp",
         "phaScore": 0,
-        "ra": "13:40",
-        "rate": 32.2,
+        "ra": "14:32",
+        "rate": 31.4,
         "rating": 0,
-        "rmsN": 0.44,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "rmsN": 0.42,
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.13,
-        "uncP1": 0.17,
+        "unc": 0.15,
+        "uncP1": 0.19,
         "vInf": null
       }
     },
     {
-      "badges": [],
+      "badges": [
+        "stale_scout_run"
+      ],
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
         "observability": 0.6444,
         "pha": 0.04,
         "sparse": 0.3997,
-        "urgency": 0.1298
+        "urgency": 0.1364
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.62,
@@ -75,14 +76,14 @@
         "neoScore": 62,
         "objectName": "A11KvfY",
         "phaScore": 4,
-        "ra": "07:27",
+        "ra": "07:22",
         "rate": 2.2,
         "rating": 0,
         "rmsN": 0.61,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 43,
-        "unc": 0.44,
-        "uncP1": 1.1,
+        "unc": 0.74,
+        "uncP1": 1.5,
         "vInf": null
       }
     },
@@ -94,7 +95,7 @@
         "observability": 0.83,
         "pha": 0.0,
         "sparse": 0.4592,
-        "urgency": 0.3845
+        "urgency": 0.3632
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -105,7 +106,7 @@
         "Vmag": 19.7,
         "arc": 33.55,
         "caDist": 5.9,
-        "dec": "+15",
+        "dec": "+16",
         "elong": 163.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -116,14 +117,14 @@
         "neoScore": 100,
         "objectName": "A11Kvrp",
         "phaScore": 0,
-        "ra": "03:39",
-        "rate": 4.2,
+        "ra": "03:42",
+        "rate": 4.0,
         "rating": 0,
         "rmsN": 1.24,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 1.5,
-        "uncP1": 6.2,
+        "unc": 3.8,
+        "uncP1": 9.4,
         "vInf": 2.0
       }
     },
@@ -135,10 +136,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.6287,
-        "observability": 0.5489,
+        "observability": 0.3856,
         "pha": 0.0,
         "sparse": 0.6008,
-        "urgency": 0.31
+        "urgency": 0.3034
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -146,11 +147,11 @@
       "objectName": "A11Kvrw",
       "raw": {
         "H": 29.3,
-        "Vmag": 20.6,
+        "Vmag": 21.7,
         "arc": 8.21,
         "caDist": 1.3,
         "dec": "-09",
-        "elong": 92.0,
+        "elong": 80.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-03T20:35:00Z",
@@ -160,14 +161,14 @@
         "neoScore": 100,
         "objectName": "A11Kvrw",
         "phaScore": 0,
-        "ra": "10:24",
-        "rate": 78.8,
+        "ra": "11:17",
+        "rate": 47.4,
         "rating": 0,
         "rmsN": 0.61,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
         "unc": 18.0,
-        "uncP1": 17.0,
+        "uncP1": 16.0,
         "vInf": 5.6
       }
     },
@@ -181,7 +182,7 @@
         "observability": 0.6267,
         "pha": 0.0,
         "sparse": 0.0,
-        "urgency": 0.0375
+        "urgency": 0.0291
       },
       "first_seen": "2026-11-27T21:16:10Z",
       "gate": 0.0,
@@ -207,10 +208,10 @@
         "rate": 0.2,
         "rating": 0,
         "rmsN": 0.77,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 100,
-        "unc": 0.03,
-        "uncP1": 0.04,
+        "unc": 0.04,
+        "uncP1": 0.05,
         "vInf": null
       }
     },
@@ -248,7 +249,7 @@
         "rate": 0.1,
         "rating": 0,
         "rmsN": 0.55,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 100,
         "unc": 0.01,
         "uncP1": 0.01,
@@ -263,10 +264,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.6902,
-        "observability": 0.52,
+        "observability": 0.5,
         "pha": 0.0,
         "sparse": 0.0474,
-        "urgency": 0.0
+        "urgency": 0.0528
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 1.0,
@@ -274,10 +275,10 @@
       "objectName": "CF4XWR2",
       "raw": {
         "H": 29.1,
-        "Vmag": 22.8,
+        "Vmag": 23.0,
         "arc": 44.97,
         "caDist": 0.85,
-        "dec": "+21",
+        "dec": "+22",
         "elong": 178.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -289,55 +290,57 @@
         "objectName": "CF4XWR2",
         "phaScore": 0,
         "ra": "04:40",
-        "rate": 1.0,
+        "rate": 0.9,
         "rating": 0,
         "rmsN": 0.72,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
         "unc": 0.02,
-        "uncP1": 0.02,
+        "uncP1": 0.03,
         "vInf": 13.8
       }
     },
     {
-      "badges": [],
+      "badges": [
+        "few_observations"
+      ],
       "closeness_source": "moid",
       "factors": {
-        "closeness": 0.0363,
-        "observability": 0.5956,
-        "pha": 0.0,
-        "sparse": 0.4118,
-        "urgency": 0.1479
+        "closeness": 0.237,
+        "observability": 0.6156,
+        "pha": 0.39,
+        "sparse": 1.0,
+        "urgency": 0.4346
       },
       "first_seen": "2026-12-04T20:50:18Z",
       "gate": 1.0,
       "missing": [],
       "objectName": "CYT299",
       "raw": {
-        "H": 18.8,
-        "Vmag": 20.0,
-        "arc": 29.95,
+        "H": 19.3,
+        "Vmag": 19.8,
+        "arc": 0.43,
         "caDist": null,
-        "dec": "-18",
+        "dec": "-17",
         "elong": 89.0,
         "geocentricScore": 0,
         "ieoScore": 0,
-        "lastRun": "2026-12-04T20:48:00Z",
-        "moid": 0.2,
-        "nObs": 9,
-        "neo1kmScore": 0,
+        "lastRun": "2026-12-05T18:40:00Z",
+        "moid": 0.05,
+        "nObs": 2,
+        "neo1kmScore": 10,
         "neoScore": 100,
         "objectName": "CYT299",
-        "phaScore": 0,
-        "ra": "23:09",
+        "phaScore": 39,
+        "ra": "23:11",
         "rate": 3.3,
-        "rating": 0,
-        "rmsN": 0.65,
-        "tEphem": "2026-12-05T07:45:00Z",
-        "tisserandScore": 67,
-        "unc": 0.09,
-        "uncP1": 0.28,
-        "vInf": null
+        "rating": null,
+        "rmsN": 0.0,
+        "tEphem": "2026-12-05T20:30:00Z",
+        "tisserandScore": 25,
+        "unc": 0.59,
+        "uncP1": 4.6,
+        "vInf": 69.1
       }
     },
     {
@@ -349,10 +352,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2482,
-        "observability": 0.75,
+        "observability": 0.76,
         "pha": 0.0,
         "sparse": 0.9691,
-        "urgency": 0.6009
+        "urgency": 0.6511
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 0.9,
@@ -360,10 +363,10 @@
       "objectName": "D0N029A",
       "raw": {
         "H": 23.3,
-        "Vmag": 20.5,
+        "Vmag": 20.4,
         "arc": 0.68,
         "caDist": 18.0,
-        "dec": "+34",
+        "dec": "+33",
         "elong": 162.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -378,10 +381,10 @@
         "rate": 1.4,
         "rating": 1,
         "rmsN": 0.07,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 47,
-        "unc": 36.0,
-        "uncP1": 86.0,
+        "unc": 60.0,
+        "uncP1": 140.0,
         "vInf": 32.6
       }
     },
@@ -398,7 +401,7 @@
         "observability": 0.3867,
         "pha": 0.0,
         "sparse": 1.0,
-        "urgency": 0.5783
+        "urgency": 0.5836
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -406,7 +409,7 @@
       "objectName": "DNA0025",
       "raw": {
         "H": 29.9,
-        "Vmag": 25.5,
+        "Vmag": 25.9,
         "arc": 0.3,
         "caDist": 0.04,
         "dec": "+17",
@@ -421,13 +424,13 @@
         "objectName": "DNA0025",
         "phaScore": 0,
         "ra": "01:23",
-        "rate": 0.2,
+        "rate": 0.1,
         "rating": null,
         "rmsN": 0.35,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 27,
-        "unc": 150.0,
-        "uncP1": 170.0,
+        "unc": 160.0,
+        "uncP1": 180.0,
         "vInf": 36.8
       }
     },
@@ -440,10 +443,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2653,
-        "observability": 0.6222,
+        "observability": 0.6311,
         "pha": 0.52,
         "sparse": 1.0,
-        "urgency": 0.7396
+        "urgency": 0.7466
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -451,11 +454,11 @@
       "objectName": "DNAh230",
       "raw": {
         "H": 17.5,
-        "Vmag": 17.0,
+        "Vmag": 16.9,
         "arc": 0.08,
         "caDist": 16.0,
-        "dec": "+27",
-        "elong": 50.0,
+        "dec": "+29",
+        "elong": 52.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-03T03:45:00Z",
@@ -465,14 +468,14 @@
         "neoScore": 100,
         "objectName": "DNAh230",
         "phaScore": 52,
-        "ra": "16:39",
-        "rate": 10.2,
+        "ra": "16:37",
+        "rate": 9.1,
         "rating": null,
         "rmsN": 0.15,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 42,
-        "unc": 210.0,
-        "uncP1": 400.0,
+        "unc": 300.0,
+        "uncP1": 500.0,
         "vInf": 26.0
       }
     },
@@ -483,10 +486,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.233,
-        "observability": 0.71,
+        "observability": 0.7,
         "pha": 0.0,
         "sparse": 0.5147,
-        "urgency": 0.3114
+        "urgency": 0.327
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -494,7 +497,7 @@
       "objectName": "DNArd23",
       "raw": {
         "H": 23.0,
-        "Vmag": 20.9,
+        "Vmag": 21.0,
         "arc": 25.88,
         "caDist": 20.0,
         "dec": "+15",
@@ -508,14 +511,14 @@
         "neoScore": 100,
         "objectName": "DNArd23",
         "phaScore": 0,
-        "ra": "01:44",
-        "rate": 5.4,
+        "ra": "01:48",
+        "rate": 4.8,
         "rating": 0,
         "rmsN": 0.81,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 57,
-        "unc": 4.7,
-        "uncP1": 8.5,
+        "unc": 6.7,
+        "uncP1": 11.0,
         "vInf": 34.9
       }
     },
@@ -530,7 +533,7 @@
         "observability": 0.4889,
         "pha": 0.28,
         "sparse": 0.7903,
-        "urgency": 0.1685
+        "urgency": 0.1777
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.88,
@@ -556,10 +559,10 @@
         "rate": 0.4,
         "rating": 0,
         "rmsN": 0.26,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 62,
-        "unc": 2.2,
-        "uncP1": 3.1,
+        "unc": 2.7,
+        "uncP1": 3.6,
         "vInf": null
       }
     },
@@ -576,7 +579,7 @@
         "observability": 0.4,
         "pha": 0.0,
         "sparse": 0.9706,
-        "urgency": 0.7087
+        "urgency": 0.7043
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -584,11 +587,11 @@
       "objectName": "LX00173",
       "raw": {
         "H": 31.1,
-        "Vmag": 24.6,
+        "Vmag": 24.9,
         "arc": 0.12,
         "caDist": 1.5,
-        "dec": "+27",
-        "elong": 152.0,
+        "dec": "+28",
+        "elong": 151.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T11:50:00Z",
@@ -598,13 +601,13 @@
         "neoScore": 100,
         "objectName": "LX00173",
         "phaScore": 0,
-        "ra": "06:45",
-        "rate": 4.9,
+        "ra": "06:52",
+        "rate": 3.9,
         "rating": null,
         "rmsN": 0.32,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 51,
-        "unc": 2900.0,
+        "unc": 3000.0,
         "uncP1": 3100.0,
         "vInf": 12.0
       }
@@ -618,10 +621,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.5737,
-        "observability": 0.45,
+        "observability": 0.42,
         "pha": 0.0,
         "sparse": 0.7576,
-        "urgency": 0.4461
+        "urgency": 0.449
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -629,7 +632,7 @@
       "objectName": "LX10209",
       "raw": {
         "H": 29.5,
-        "Vmag": 23.5,
+        "Vmag": 23.8,
         "arc": 1.29,
         "caDist": 1.9,
         "dec": "+26",
@@ -643,14 +646,14 @@
         "neoScore": 100,
         "objectName": "LX10209",
         "phaScore": 0,
-        "ra": "04:38",
-        "rate": 2.8,
+        "ra": "04:39",
+        "rate": 2.2,
         "rating": 0,
         "rmsN": 0.41,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 46,
-        "unc": 33.0,
-        "uncP1": 43.0,
+        "unc": 38.0,
+        "uncP1": 47.0,
         "vInf": 19.2
       }
     },
@@ -663,10 +666,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.3195,
-        "observability": 0.69,
+        "observability": 0.6644,
         "pha": 0.0,
         "sparse": 0.895,
-        "urgency": 0.7614
+        "urgency": 0.749
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -674,11 +677,11 @@
       "objectName": "LX20015",
       "raw": {
         "H": 23.5,
-        "Vmag": 19.9,
+        "Vmag": 20.2,
         "arc": 1.06,
         "caDist": 11.0,
-        "dec": "+23",
-        "elong": 108.0,
+        "dec": "+26",
+        "elong": 109.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-04T03:15:00Z",
@@ -689,13 +692,13 @@
         "objectName": "LX20015",
         "phaScore": 0,
         "ra": "23:31",
-        "rate": 16.2,
+        "rate": 13.1,
         "rating": 0,
         "rmsN": 0.04,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 31,
-        "unc": 330.0,
-        "uncP1": 560.0,
+        "unc": 460.0,
+        "uncP1": 670.0,
         "vInf": 30.3
       }
     },
@@ -706,10 +709,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
-        "observability": 0.46,
+        "observability": 0.4644,
         "pha": 0.0,
         "sparse": 0.4417,
-        "urgency": 0.1223
+        "urgency": 0.1333
       },
       "first_seen": "2026-11-29T20:30:19Z",
       "gate": 0.0,
@@ -720,8 +723,8 @@
         "Vmag": 21.4,
         "arc": 22.24,
         "caDist": null,
-        "dec": "-28",
-        "elong": 90.0,
+        "dec": "-29",
+        "elong": 91.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-11-30T13:26:00Z",
@@ -731,14 +734,14 @@
         "neoScore": 0,
         "objectName": "P12sS3g",
         "phaScore": 0,
-        "ra": "09:52",
+        "ra": "09:53",
         "rate": 1.5,
         "rating": 0,
         "rmsN": 0.66,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 83,
-        "unc": 1.4,
-        "uncP1": 2.0,
+        "unc": 1.8,
+        "uncP1": 2.4,
         "vInf": null
       }
     },
@@ -749,10 +752,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
-        "observability": 0.5633,
+        "observability": 0.5533,
         "pha": 0.0,
         "sparse": 0.4882,
-        "urgency": 0.082
+        "urgency": 0.1034
       },
       "first_seen": "2026-11-30T08:21:06Z",
       "gate": 0.03,
@@ -760,10 +763,10 @@
       "objectName": "P12sUO8",
       "raw": {
         "H": 19.9,
-        "Vmag": 21.3,
+        "Vmag": 21.4,
         "arc": 18.77,
         "caDist": null,
-        "dec": "-22",
+        "dec": "-21",
         "elong": 111.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -778,10 +781,10 @@
         "rate": 2.6,
         "rating": 0,
         "rmsN": 0.29,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.99,
-        "uncP1": 1.4,
+        "unc": 1.2,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -795,7 +798,7 @@
         "observability": 0.66,
         "pha": 0.0,
         "sparse": 0.6255,
-        "urgency": 0.0475
+        "urgency": 0.0396
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.0,
@@ -807,7 +810,7 @@
         "arc": 6.42,
         "caDist": null,
         "dec": "+15",
-        "elong": 170.0,
+        "elong": 171.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T01:03:00Z",
@@ -817,14 +820,14 @@
         "neoScore": 0,
         "objectName": "P12sUQS",
         "phaScore": 0,
-        "ra": "05:09",
+        "ra": "05:08",
         "rate": 0.3,
         "rating": 0,
         "rmsN": 0.69,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 100,
-        "unc": 0.25,
-        "uncP1": 0.36,
+        "unc": 0.31,
+        "uncP1": 0.42,
         "vInf": null
       }
     },
@@ -839,7 +842,7 @@
         "observability": 0.63,
         "pha": 0.0,
         "sparse": 0.9029,
-        "urgency": 0.4486
+        "urgency": 0.4525
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.65,
@@ -850,8 +853,8 @@
         "Vmag": 21.7,
         "arc": 0.98,
         "caDist": null,
-        "dec": "-04",
-        "elong": 152.0,
+        "dec": "-05",
+        "elong": 151.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-11-30T18:36:00Z",
@@ -865,10 +868,10 @@
         "rate": 1.4,
         "rating": 0,
         "rmsN": 0.2,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 57,
-        "unc": 31.0,
-        "uncP1": 42.0,
+        "unc": 37.0,
+        "uncP1": 47.0,
         "vInf": null
       }
     },
@@ -882,7 +885,7 @@
         "observability": 0.62,
         "pha": 0.0,
         "sparse": 0.3751,
-        "urgency": 0.0612
+        "urgency": 0.0515
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.0,
@@ -893,7 +896,7 @@
         "Vmag": 21.8,
         "arc": 43.14,
         "caDist": null,
-        "dec": "-02",
+        "dec": "-03",
         "elong": 155.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -904,14 +907,14 @@
         "neoScore": 0,
         "objectName": "P12sZOM",
         "phaScore": 0,
-        "ra": "04:38",
+        "ra": "04:37",
         "rate": 0.8,
         "rating": 0,
         "rmsN": 0.39,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 59,
-        "unc": 0.25,
-        "uncP1": 0.4,
+        "unc": 0.33,
+        "uncP1": 0.49,
         "vInf": null
       }
     },
@@ -925,7 +928,7 @@
         "observability": 0.5078,
         "pha": 0.0,
         "sparse": 0.3874,
-        "urgency": 0.0605
+        "urgency": 0.0521
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.91,
@@ -947,14 +950,14 @@
         "neoScore": 91,
         "objectName": "P12sZUb",
         "phaScore": 0,
-        "ra": "00:56",
+        "ra": "00:55",
         "rate": 2.4,
         "rating": 0,
         "rmsN": 0.5,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.44,
-        "uncP1": 0.7,
+        "unc": 0.57,
+        "uncP1": 0.85,
         "vInf": null
       }
     },
@@ -968,7 +971,7 @@
         "observability": 0.65,
         "pha": 0.0,
         "sparse": 0.3343,
-        "urgency": 0.0666
+        "urgency": 0.0568
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.05,
@@ -980,7 +983,7 @@
         "arc": 20.1,
         "caDist": null,
         "dec": "-05",
-        "elong": 151.0,
+        "elong": 152.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T07:44:00Z",
@@ -990,14 +993,14 @@
         "neoScore": 5,
         "objectName": "P12t03x",
         "phaScore": 0,
-        "ra": "05:18",
+        "ra": "05:17",
         "rate": 1.0,
         "rating": 0,
         "rmsN": 0.82,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 5,
-        "unc": 0.48,
-        "uncP1": 0.8,
+        "unc": 0.64,
+        "uncP1": 0.99,
         "vInf": null
       }
     },
@@ -1012,7 +1015,7 @@
         "observability": 0.4578,
         "pha": 0.14,
         "sparse": 0.5461,
-        "urgency": 0.1112
+        "urgency": 0.1272
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -1034,14 +1037,14 @@
         "neoScore": 100,
         "objectName": "P12t7hA",
         "phaScore": 14,
-        "ra": "23:36",
-        "rate": 2.9,
+        "ra": "23:38",
+        "rate": 2.8,
         "rating": 0,
         "rmsN": 0.58,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 71,
-        "unc": 0.69,
-        "uncP1": 1.3,
+        "unc": 1.0,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -1056,7 +1059,7 @@
         "observability": 0.64,
         "pha": 0.0,
         "sparse": 0.7668,
-        "urgency": 0.3873
+        "urgency": 0.4061
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -1068,7 +1071,7 @@
         "arc": 2.83,
         "caDist": 17.0,
         "dec": "+10",
-        "elong": 160.0,
+        "elong": 159.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T20:33:00Z",
@@ -1078,14 +1081,14 @@
         "neoScore": 100,
         "objectName": "P12t7iI",
         "phaScore": 0,
-        "ra": "03:38",
+        "ra": "03:39",
         "rate": 1.6,
         "rating": 0,
         "rmsN": 0.52,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 6,
-        "unc": 8.4,
-        "uncP1": 16.0,
+        "unc": 12.0,
+        "uncP1": 21.0,
         "vInf": 11.7
       }
     },
@@ -1100,7 +1103,7 @@
         "observability": 0.62,
         "pha": 0.02,
         "sparse": 0.7749,
-        "urgency": 0.3518
+        "urgency": 0.36
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 0.86,
@@ -1112,7 +1115,7 @@
         "arc": 2.61,
         "caDist": null,
         "dec": "+06",
-        "elong": 149.0,
+        "elong": 148.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T20:33:00Z",
@@ -1122,14 +1125,14 @@
         "neoScore": 86,
         "objectName": "P12t7iJ",
         "phaScore": 2,
-        "ra": "02:58",
+        "ra": "02:56",
         "rate": 2.9,
         "rating": 0,
         "rmsN": 0.77,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 56,
-        "unc": 6.5,
-        "uncP1": 12.0,
+        "unc": 9.2,
+        "uncP1": 15.0,
         "vInf": null
       }
     },
@@ -1144,7 +1147,7 @@
         "observability": 0.61,
         "pha": 0.02,
         "sparse": 0.7675,
-        "urgency": 0.3055
+        "urgency": 0.3207
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 0.45,
@@ -1155,8 +1158,8 @@
         "Vmag": 21.9,
         "arc": 2.81,
         "caDist": null,
-        "dec": "+16",
-        "elong": 164.0,
+        "dec": "+17",
+        "elong": 163.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T20:40:00Z",
@@ -1166,14 +1169,14 @@
         "neoScore": 45,
         "objectName": "P12t7kc",
         "phaScore": 2,
-        "ra": "03:40",
+        "ra": "03:39",
         "rate": 2.2,
         "rating": 0,
         "rmsN": 0.64,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 67,
-        "unc": 4.1,
-        "uncP1": 7.7,
+        "unc": 5.9,
+        "uncP1": 10.0,
         "vInf": null
       }
     },
@@ -1187,7 +1190,7 @@
         "observability": 0.6289,
         "pha": 0.01,
         "sparse": 0.7276,
-        "urgency": 0.0859
+        "urgency": 0.0998
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.12,
@@ -1209,14 +1212,14 @@
         "neoScore": 12,
         "objectName": "P12tcTJ",
         "phaScore": 1,
-        "ra": "05:07",
+        "ra": "05:06",
         "rate": 0.5,
         "rating": 0,
         "rmsN": 0.84,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 83,
-        "unc": 0.45,
-        "uncP1": 0.87,
+        "unc": 0.65,
+        "uncP1": 1.2,
         "vInf": null
       }
     },
@@ -1230,7 +1233,7 @@
         "observability": 0.62,
         "pha": 0.0,
         "sparse": 0.6328,
-        "urgency": 0.1296
+        "urgency": 0.1185
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.34,
@@ -1242,7 +1245,7 @@
         "arc": 8.0,
         "caDist": null,
         "dec": "+40",
-        "elong": 151.0,
+        "elong": 152.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-03T22:20:00Z",
@@ -1256,10 +1259,10 @@
         "rate": 0.5,
         "rating": 0,
         "rmsN": 0.74,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 57,
-        "unc": 0.27,
-        "uncP1": 0.73,
+        "unc": 0.48,
+        "uncP1": 1.1,
         "vInf": null
       }
     },
@@ -1270,10 +1273,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.2693,
-        "observability": 0.6556,
+        "observability": 0.65,
         "pha": 0.0,
         "sparse": 0.5984,
-        "urgency": 0.134
+        "urgency": 0.1606
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -1281,11 +1284,11 @@
       "objectName": "P12thsb",
       "raw": {
         "H": 23.2,
-        "Vmag": 21.4,
+        "Vmag": 21.5,
         "arc": 15.09,
         "caDist": null,
-        "dec": "-23",
-        "elong": 134.0,
+        "dec": "-22",
+        "elong": 135.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-04T23:04:00Z",
@@ -1296,18 +1299,20 @@
         "objectName": "P12thsb",
         "phaScore": 0,
         "ra": "05:06",
-        "rate": 3.6,
+        "rate": 3.5,
         "rating": 0,
         "rmsN": 0.06,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.5,
-        "uncP1": 1.2,
+        "unc": 0.86,
+        "uncP1": 1.8,
         "vInf": 11.7
       }
     },
     {
-      "badges": [],
+      "badges": [
+        "stale_scout_run"
+      ],
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
@@ -1338,11 +1343,11 @@
         "neoScore": 0,
         "objectName": "P12tilu",
         "phaScore": 0,
-        "ra": "05:00",
+        "ra": "04:59",
         "rate": 1.1,
         "rating": 0,
         "rmsN": 0.73,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
         "unc": 0.0,
         "uncP1": 0.0,
@@ -1350,11 +1355,57 @@
       }
     },
     {
-      "badges": [],
+      "badges": [
+        "few_observations",
+        "new"
+      ],
+      "closeness_source": "moid",
+      "factors": {
+        "closeness": 0.1366,
+        "observability": 0.7,
+        "pha": 0.0,
+        "sparse": 0.793,
+        "urgency": 0.4646
+      },
+      "first_seen": "2026-12-05T20:28:34Z",
+      "gate": 1.0,
+      "missing": [],
+      "objectName": "P12tmxb",
+      "raw": {
+        "H": 22.3,
+        "Vmag": 21.0,
+        "arc": 2.92,
+        "caDist": null,
+        "dec": "+34",
+        "elong": 147.0,
+        "geocentricScore": 0,
+        "ieoScore": 0,
+        "lastRun": "2026-12-05T18:15:00Z",
+        "moid": 0.1,
+        "nObs": 4,
+        "neo1kmScore": 0,
+        "neoScore": 100,
+        "objectName": "P12tmxb",
+        "phaScore": 0,
+        "ra": "07:10",
+        "rate": 3.1,
+        "rating": 0,
+        "rmsN": 0.15,
+        "tEphem": "2026-12-05T20:30:00Z",
+        "tisserandScore": 39,
+        "unc": 0.21,
+        "uncP1": 4.5,
+        "vInf": null
+      }
+    },
+    {
+      "badges": [
+        "stale_scout_run"
+      ],
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
-        "observability": 0.4867,
+        "observability": 0.4822,
         "pha": 0.0,
         "sparse": 0.0882,
         "urgency": 0.0
@@ -1369,7 +1420,7 @@
         "arc": 1483.68,
         "caDist": null,
         "dec": "+08",
-        "elong": 105.0,
+        "elong": 104.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-04T19:03:00Z",
@@ -1383,7 +1434,7 @@
         "rate": 0.1,
         "rating": 0,
         "rmsN": 0.74,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 100,
         "unc": 0.03,
         "uncP1": 0.03,
@@ -1400,7 +1451,7 @@
         "observability": 0.66,
         "pha": 0.0,
         "sparse": 0.4968,
-        "urgency": 0.1285
+        "urgency": 0.1362
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.01,
@@ -1411,7 +1462,7 @@
         "Vmag": 21.4,
         "arc": 17.24,
         "caDist": null,
-        "dec": "-17",
+        "dec": "-16",
         "elong": 138.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -1422,14 +1473,14 @@
         "neoScore": 1,
         "objectName": "P22sUOP",
         "phaScore": 0,
-        "ra": "05:55",
-        "rate": 1.5,
+        "ra": "05:54",
+        "rate": 1.6,
         "rating": 0,
         "rmsN": 0.66,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 1.1,
-        "uncP1": 1.8,
+        "unc": 1.5,
+        "uncP1": 2.2,
         "vInf": null
       }
     },
@@ -1466,10 +1517,10 @@
         "objectName": "P22sUOQ",
         "phaScore": 0,
         "ra": "04:53",
-        "rate": 0.8,
+        "rate": 0.7,
         "rating": 0,
         "rmsN": 0.71,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
         "unc": 0.0,
         "uncP1": 0.0,
@@ -1486,7 +1537,7 @@
         "observability": 0.65,
         "pha": 0.0,
         "sparse": 0.4971,
-        "urgency": 0.086
+        "urgency": 0.1034
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.0,
@@ -1497,7 +1548,7 @@
         "Vmag": 21.5,
         "arc": 17.18,
         "caDist": null,
-        "dec": "-12",
+        "dec": "-13",
         "elong": 145.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -1512,10 +1563,10 @@
         "rate": 1.5,
         "rating": 0,
         "rmsN": 0.45,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.96,
-        "uncP1": 1.4,
+        "unc": 1.2,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -1530,7 +1581,7 @@
         "observability": 0.62,
         "pha": 0.03,
         "sparse": 0.9233,
-        "urgency": 0.3247
+        "urgency": 0.3326
       },
       "first_seen": "2026-12-01T02:00:22Z",
       "gate": 0.41,
@@ -1552,14 +1603,14 @@
         "neoScore": 41,
         "objectName": "P22sZOV",
         "phaScore": 3,
-        "ra": "05:29",
+        "ra": "05:28",
         "rate": 1.0,
         "rating": 0,
         "rmsN": 0.25,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 65,
-        "unc": 8.0,
-        "uncP1": 12.0,
+        "unc": 10.0,
+        "uncP1": 14.0,
         "vInf": null
       }
     },
@@ -1573,7 +1624,7 @@
         "observability": 0.6067,
         "pha": 0.0,
         "sparse": 0.4293,
-        "urgency": 0.1003
+        "urgency": 0.1148
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.14,
@@ -1599,10 +1650,10 @@
         "rate": 0.7,
         "rating": 0,
         "rmsN": 0.6,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 7,
-        "unc": 0.86,
-        "uncP1": 1.4,
+        "unc": 1.1,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -1613,10 +1664,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2192,
-        "observability": 0.5056,
+        "observability": 0.5011,
         "pha": 0.0,
         "sparse": 0.4567,
-        "urgency": 0.0505
+        "urgency": 0.0435
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 1.0,
@@ -1627,8 +1678,8 @@
         "Vmag": 22.5,
         "arc": 19.17,
         "caDist": 22.0,
-        "dec": "-32",
-        "elong": 125.0,
+        "dec": "-33",
+        "elong": 124.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T05:11:00Z",
@@ -1638,26 +1689,28 @@
         "neoScore": 100,
         "objectName": "P22sZX1",
         "phaScore": 0,
-        "ra": "04:51",
-        "rate": 3.4,
+        "ra": "04:52",
+        "rate": 3.2,
         "rating": 0,
         "rmsN": 0.74,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.38,
-        "uncP1": 0.56,
+        "unc": 0.48,
+        "uncP1": 0.67,
         "vInf": null
       }
     },
     {
-      "badges": [],
+      "badges": [
+        "stale_scout_run"
+      ],
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0363,
-        "observability": 0.64,
+        "observability": 0.63,
         "pha": 0.0,
         "sparse": 0.2782,
-        "urgency": 0.0666
+        "urgency": 0.0528
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 1.0,
@@ -1665,11 +1718,11 @@
       "objectName": "P22sZYC",
       "raw": {
         "H": 24.4,
-        "Vmag": 21.6,
+        "Vmag": 21.7,
         "arc": 62.94,
         "caDist": null,
-        "dec": "+25",
-        "elong": 166.0,
+        "dec": "+24",
+        "elong": 165.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-04T10:46:00Z",
@@ -1680,13 +1733,13 @@
         "objectName": "P22sZYC",
         "phaScore": 0,
         "ra": "03:43",
-        "rate": 4.7,
+        "rate": 4.6,
         "rating": 0,
         "rmsN": 0.88,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.03,
-        "uncP1": 0.05,
+        "unc": 0.04,
+        "uncP1": 0.06,
         "vInf": null
       }
     },
@@ -1700,7 +1753,7 @@
         "observability": 0.64,
         "pha": 0.0,
         "sparse": 0.438,
-        "urgency": 0.1081
+        "urgency": 0.1148
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.01,
@@ -1711,8 +1764,8 @@
         "Vmag": 21.6,
         "arc": 17.22,
         "caDist": null,
-        "dec": "+48",
-        "elong": 153.0,
+        "dec": "+47",
+        "elong": 154.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T05:07:00Z",
@@ -1722,14 +1775,14 @@
         "neoScore": 1,
         "objectName": "P22sZYw",
         "phaScore": 0,
-        "ra": "05:31",
+        "ra": "05:30",
         "rate": 1.4,
         "rating": 0,
         "rmsN": 0.47,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.81,
-        "uncP1": 1.4,
+        "unc": 1.1,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -1743,7 +1796,7 @@
         "observability": 0.6,
         "pha": 0.0,
         "sparse": 0.4683,
-        "urgency": 0.2122
+        "urgency": 0.2245
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 1.0,
@@ -1765,14 +1818,14 @@
         "neoScore": 100,
         "objectName": "P22t05k",
         "phaScore": 0,
-        "ra": "05:49",
+        "ra": "05:50",
         "rate": 0.7,
         "rating": 0,
         "rmsN": 0.31,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 50,
-        "unc": 2.4,
-        "uncP1": 3.9,
+        "unc": 3.2,
+        "uncP1": 4.8,
         "vInf": null
       }
     },
@@ -1783,10 +1836,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0363,
-        "observability": 0.62,
+        "observability": 0.63,
         "pha": 0.0,
         "sparse": 0.4703,
-        "urgency": 0.0969
+        "urgency": 0.1272
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.91,
@@ -1794,11 +1847,11 @@
       "objectName": "P22t07q",
       "raw": {
         "H": 22.5,
-        "Vmag": 21.8,
+        "Vmag": 21.7,
         "arc": 16.74,
         "caDist": null,
         "dec": "+16",
-        "elong": 167.0,
+        "elong": 168.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T11:52:00Z",
@@ -1808,14 +1861,14 @@
         "neoScore": 91,
         "objectName": "P22t07q",
         "phaScore": 0,
-        "ra": "05:33",
+        "ra": "05:32",
         "rate": 0.7,
         "rating": 0,
         "rmsN": 0.56,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.77,
-        "uncP1": 1.3,
+        "unc": 1.0,
+        "uncP1": 1.7,
         "vInf": null
       }
     },
@@ -1826,10 +1879,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0,
-        "observability": 0.5867,
+        "observability": 0.5911,
         "pha": 0.07,
         "sparse": 0.3652,
-        "urgency": 0.0865
+        "urgency": 0.1025
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.52,
@@ -1841,7 +1894,7 @@
         "arc": 19.8,
         "caDist": null,
         "dec": "+64",
-        "elong": 114.0,
+        "elong": 115.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T14:43:00Z",
@@ -1851,14 +1904,14 @@
         "neoScore": 52,
         "objectName": "P22t6gH",
         "phaScore": 7,
-        "ra": "10:05",
+        "ra": "10:04",
         "rate": 1.2,
         "rating": 0,
         "rmsN": 0.4,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 89,
-        "unc": 0.72,
-        "uncP1": 1.2,
+        "unc": 0.96,
+        "uncP1": 1.5,
         "vInf": null
       }
     },
@@ -1873,7 +1926,7 @@
         "observability": 0.5467,
         "pha": 0.23,
         "sparse": 0.9923,
-        "urgency": 0.3123
+        "urgency": 0.333
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 0.67,
@@ -1895,14 +1948,14 @@
         "neoScore": 67,
         "objectName": "P22t6jK",
         "phaScore": 23,
-        "ra": "10:06",
+        "ra": "10:08",
         "rate": 0.6,
         "rating": 0,
         "rmsN": 0.04,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 48,
-        "unc": 7.5,
-        "uncP1": 11.0,
+        "unc": 8.7,
+        "uncP1": 13.0,
         "vInf": null
       }
     },
@@ -1916,7 +1969,7 @@
         "observability": 0.62,
         "pha": 0.31,
         "sparse": 0.6555,
-        "urgency": 0.2821
+        "urgency": 0.2966
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -1938,14 +1991,14 @@
         "neoScore": 100,
         "objectName": "P22t7dm",
         "phaScore": 31,
-        "ra": "03:52",
+        "ra": "03:50",
         "rate": 2.3,
         "rating": 0,
         "rmsN": 0.59,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 42,
-        "unc": 3.1,
-        "uncP1": 6.0,
+        "unc": 4.6,
+        "uncP1": 7.9,
         "vInf": 23.7
       }
     },
@@ -1957,10 +2010,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.1366,
-        "observability": 0.5756,
+        "observability": 0.5611,
         "pha": 0.0,
         "sparse": 0.7513,
-        "urgency": 0.3421
+        "urgency": 0.3572
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -1968,11 +2021,11 @@
       "objectName": "P22t7iQ",
       "raw": {
         "H": 23.6,
-        "Vmag": 22.2,
+        "Vmag": 22.3,
         "arc": 3.3,
         "caDist": null,
-        "dec": "-22",
-        "elong": 134.0,
+        "dec": "-23",
+        "elong": 133.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-02T20:42:00Z",
@@ -1983,13 +2036,13 @@
         "objectName": "P22t7iQ",
         "phaScore": 0,
         "ra": "05:39",
-        "rate": 4.1,
+        "rate": 3.9,
         "rating": 0,
         "rmsN": 0.33,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 55,
-        "unc": 7.0,
-        "uncP1": 12.0,
+        "unc": 9.4,
+        "uncP1": 15.0,
         "vInf": null
       }
     },
@@ -2004,7 +2057,7 @@
         "observability": 0.56,
         "pha": 0.07,
         "sparse": 0.7498,
-        "urgency": 0.0903
+        "urgency": 0.1075
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 0.46,
@@ -2026,28 +2079,26 @@
         "neoScore": 46,
         "objectName": "P22t7iY",
         "phaScore": 7,
-        "ra": "05:37",
+        "ra": "05:36",
         "rate": 0.9,
         "rating": 0,
         "rmsN": 0.79,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 73,
-        "unc": 0.49,
-        "uncP1": 0.98,
+        "unc": 0.71,
+        "uncP1": 1.3,
         "vInf": null
       }
     },
     {
-      "badges": [
-        "stale_scout_run"
-      ],
+      "badges": [],
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.233,
         "observability": 0.71,
         "pha": 0.0,
-        "sparse": 0.2988,
-        "urgency": 0.1027
+        "sparse": 0.1901,
+        "urgency": 0.0903
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -2056,27 +2107,27 @@
       "raw": {
         "H": 25.7,
         "Vmag": 20.9,
-        "arc": 38.29,
+        "arc": 62.87,
         "caDist": 20.0,
-        "dec": "+01",
-        "elong": 158.0,
+        "dec": "+02",
+        "elong": 159.0,
         "geocentricScore": 0,
         "ieoScore": 0,
-        "lastRun": "2026-12-04T00:58:00Z",
+        "lastRun": "2026-12-05T15:45:00Z",
         "moid": 0.04,
-        "nObs": 12,
+        "nObs": 14,
         "neo1kmScore": 0,
         "neoScore": 100,
         "objectName": "P22t7j0",
         "phaScore": 0,
-        "ra": "04:20",
-        "rate": 8.3,
+        "ra": "04:25",
+        "rate": 7.9,
         "rating": 0,
-        "rmsN": 0.54,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "rmsN": 0.56,
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.05,
-        "uncP1": 0.11,
+        "unc": 0.02,
+        "uncP1": 0.04,
         "vInf": 6.8
       }
     },
@@ -2091,7 +2142,7 @@
         "observability": 0.66,
         "pha": 0.0,
         "sparse": 0.7107,
-        "urgency": 0.2524
+        "urgency": 0.2753
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.3,
@@ -2113,14 +2164,14 @@
         "neoScore": 30,
         "objectName": "P22tcUv",
         "phaScore": 0,
-        "ra": "04:50",
+        "ra": "04:49",
         "rate": 2.0,
         "rating": 0,
         "rmsN": 0.63,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 68,
-        "unc": 1.6,
-        "uncP1": 3.7,
+        "unc": 2.6,
+        "uncP1": 5.3,
         "vInf": null
       }
     },
@@ -2134,7 +2185,7 @@
         "observability": 0.6022,
         "pha": 0.0,
         "sparse": 0.7498,
-        "urgency": 0.3291
+        "urgency": 0.3397
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -2160,10 +2211,10 @@
         "rate": 2.6,
         "rating": 0,
         "rmsN": 0.55,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 34,
-        "unc": 3.1,
-        "uncP1": 7.3,
+        "unc": 5.1,
+        "uncP1": 10.0,
         "vInf": null
       }
     },
@@ -2174,10 +2225,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2565,
-        "observability": 0.6778,
+        "observability": 0.6922,
         "pha": 0.0,
         "sparse": 0.6251,
-        "urgency": 0.2145
+        "urgency": 0.2446
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 1.0,
@@ -2185,11 +2236,11 @@
       "objectName": "P22tcVj",
       "raw": {
         "H": 23.2,
-        "Vmag": 20.6,
+        "Vmag": 20.5,
         "arc": 8.64,
         "caDist": 17.0,
-        "dec": "+40",
-        "elong": 121.0,
+        "dec": "+39",
+        "elong": 122.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-03T22:59:00Z",
@@ -2199,14 +2250,14 @@
         "neoScore": 100,
         "objectName": "P22tcVj",
         "phaScore": 0,
-        "ra": "09:14",
-        "rate": 4.0,
+        "ra": "09:12",
+        "rate": 4.3,
         "rating": 0,
         "rmsN": 2.14,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.69,
-        "uncP1": 2.0,
+        "unc": 1.3,
+        "uncP1": 3.2,
         "vInf": 14.4
       }
     },
@@ -2218,10 +2269,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.0363,
-        "observability": 0.5811,
+        "observability": 0.5856,
         "pha": 0.02,
         "sparse": 0.9092,
-        "urgency": 0.4927
+        "urgency": 0.5136
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.89,
@@ -2232,8 +2283,8 @@
         "Vmag": 21.7,
         "arc": 0.92,
         "caDist": null,
-        "dec": "+36",
-        "elong": 124.0,
+        "dec": "+37",
+        "elong": 125.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-03T18:32:00Z",
@@ -2243,14 +2294,14 @@
         "neoScore": 89,
         "objectName": "P22thrh",
         "phaScore": 2,
-        "ra": "08:58",
-        "rate": 4.7,
+        "ra": "08:57",
+        "rate": 4.8,
         "rating": 0,
         "rmsN": 0.53,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 32,
-        "unc": 9.8,
-        "uncP1": 27.0,
+        "unc": 18.0,
+        "uncP1": 41.0,
         "vInf": null
       }
     },
@@ -2262,10 +2313,10 @@
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.1366,
-        "observability": 0.63,
+        "observability": 0.64,
         "pha": 0.0,
         "sparse": 0.954,
-        "urgency": 0.4381
+        "urgency": 0.4466
       },
       "first_seen": "2026-12-04T07:55:32Z",
       "gate": 0.78,
@@ -2273,7 +2324,7 @@
       "objectName": "P22ths2",
       "raw": {
         "H": 23.5,
-        "Vmag": 21.7,
+        "Vmag": 21.6,
         "arc": 0.79,
         "caDist": null,
         "dec": "+04",
@@ -2291,10 +2342,10 @@
         "rate": 1.3,
         "rating": 0,
         "rmsN": 0.05,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 56,
-        "unc": 12.0,
-        "uncP1": 24.0,
+        "unc": 18.0,
+        "uncP1": 31.0,
         "vInf": null
       }
     },
@@ -2303,10 +2354,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.3069,
-        "observability": 0.7744,
+        "observability": 0.7844,
         "pha": 0.0,
         "sparse": 0.6055,
-        "urgency": 0.4165
+        "urgency": 0.4017
       },
       "first_seen": "2026-12-04T20:50:18Z",
       "gate": 1.0,
@@ -2314,10 +2365,10 @@
       "objectName": "P22tilz",
       "raw": {
         "H": 23.4,
-        "Vmag": 19.1,
+        "Vmag": 19.0,
         "arc": 10.5,
         "caDist": 12.0,
-        "dec": "-18",
+        "dec": "-17",
         "elong": 109.0,
         "geocentricScore": 0,
         "ieoScore": 0,
@@ -2328,28 +2379,70 @@
         "neoScore": 100,
         "objectName": "P22tilz",
         "phaScore": 0,
-        "ra": "08:45",
-        "rate": 10.7,
+        "ra": "08:51",
+        "rate": 11.7,
         "rating": 0,
         "rmsN": 0.74,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.25,
-        "uncP1": 2.9,
+        "unc": 1.2,
+        "uncP1": 5.9,
         "vInf": 9.0
       }
     },
     {
       "badges": [
+        "few_observations",
         "new"
       ],
+      "closeness_source": "moid",
+      "factors": {
+        "closeness": 0.1366,
+        "observability": 0.65,
+        "pha": 0.0,
+        "sparse": 0.8895,
+        "urgency": 0.3072
+      },
+      "first_seen": "2026-12-05T20:28:34Z",
+      "gate": 0.78,
+      "missing": [],
+      "objectName": "SZ01924",
+      "raw": {
+        "H": 23.9,
+        "Vmag": 21.5,
+        "arc": 1.5,
+        "caDist": null,
+        "dec": "+21",
+        "elong": 179.0,
+        "geocentricScore": 0,
+        "ieoScore": 0,
+        "lastRun": "2026-12-05T09:23:00Z",
+        "moid": 0.1,
+        "nObs": 3,
+        "neo1kmScore": 0,
+        "neoScore": 78,
+        "objectName": "SZ01924",
+        "phaScore": 0,
+        "ra": "04:45",
+        "rate": 0.5,
+        "rating": 0,
+        "rmsN": 0.03,
+        "tEphem": "2026-12-05T20:30:00Z",
+        "tisserandScore": 60,
+        "unc": 7.8,
+        "uncP1": 11.0,
+        "vInf": null
+      }
+    },
+    {
+      "badges": [],
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2259,
         "observability": 0.75,
         "pha": 0.0,
         "sparse": 0.4891,
-        "urgency": 0.5383
+        "urgency": 0.5241
       },
       "first_seen": "2026-12-05T07:44:57Z",
       "gate": 1.0,
@@ -2360,8 +2453,8 @@
         "Vmag": 20.5,
         "arc": 3.22,
         "caDist": 21.0,
-        "dec": "+23",
-        "elong": 176.0,
+        "dec": "+21",
+        "elong": 178.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-05T02:03:00Z",
@@ -2371,28 +2464,26 @@
         "neoScore": 100,
         "objectName": "Sar3026",
         "phaScore": 0,
-        "ra": "04:31",
-        "rate": 15.9,
+        "ra": "04:40",
+        "rate": 15.1,
         "rating": 0,
         "rmsN": 0.26,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 53,
-        "unc": 1.8,
-        "uncP1": 13.0,
+        "unc": 6.2,
+        "uncP1": 24.0,
         "vInf": null
       }
     },
     {
-      "badges": [
-        "new"
-      ],
+      "badges": [],
       "closeness_source": "caDist",
       "factors": {
-        "closeness": 0.3621,
-        "observability": 0.93,
+        "closeness": 0.3603,
+        "observability": 0.86,
         "pha": 0.0,
-        "sparse": 0.3263,
-        "urgency": 0.4979
+        "sparse": 0.131,
+        "urgency": 0.196
       },
       "first_seen": "2026-12-05T07:44:57Z",
       "gate": 1.0,
@@ -2400,42 +2491,40 @@
       "objectName": "Sar3027",
       "raw": {
         "H": 26.7,
-        "Vmag": 18.7,
-        "arc": 2.81,
-        "caDist": 8.2,
-        "dec": "+21",
-        "elong": 178.0,
+        "Vmag": 19.4,
+        "arc": 19.59,
+        "caDist": 8.3,
+        "dec": "+13",
+        "elong": 170.0,
         "geocentricScore": 0,
         "ieoScore": 0,
-        "lastRun": "2026-12-05T02:24:00Z",
+        "lastRun": "2026-12-05T19:14:00Z",
         "moid": 0.02,
-        "nObs": 21,
+        "nObs": 41,
         "neo1kmScore": 0,
         "neoScore": 100,
         "objectName": "Sar3027",
         "phaScore": 0,
-        "ra": "04:39",
-        "rate": 43.0,
+        "ra": "04:44",
+        "rate": 36.6,
         "rating": 0,
-        "rmsN": 0.28,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "rmsN": 0.46,
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
-        "unc": 0.42,
-        "uncP1": 6.1,
-        "vInf": 12.9
+        "unc": 0.02,
+        "uncP1": 0.09,
+        "vInf": 13.1
       }
     },
     {
-      "badges": [
-        "new"
-      ],
+      "badges": [],
       "closeness_source": "caDist",
       "factors": {
-        "closeness": 0.3656,
-        "observability": 0.81,
+        "closeness": 0.3675,
+        "observability": 0.78,
         "pha": 0.0,
-        "sparse": 0.5953,
-        "urgency": 0.5888
+        "sparse": 0.1942,
+        "urgency": 0.3
       },
       "first_seen": "2026-12-05T07:44:57Z",
       "gate": 1.0,
@@ -2443,42 +2532,40 @@
       "objectName": "Sar3028",
       "raw": {
         "H": 27.3,
-        "Vmag": 19.9,
-        "arc": 2.01,
-        "caDist": 8.0,
-        "dec": "+38",
-        "elong": 164.0,
+        "Vmag": 20.2,
+        "arc": 18.75,
+        "caDist": 7.9,
+        "dec": "+42",
+        "elong": 160.0,
         "geocentricScore": 0,
         "ieoScore": 0,
-        "lastRun": "2026-12-05T03:31:00Z",
+        "lastRun": "2026-12-05T20:16:00Z",
         "moid": 0.02,
-        "nObs": 12,
+        "nObs": 18,
         "neo1kmScore": 0,
         "neoScore": 100,
         "objectName": "Sar3028",
         "phaScore": 0,
-        "ra": "04:53",
-        "rate": 29.7,
+        "ra": "05:19",
+        "rate": 26.4,
         "rating": 0,
-        "rmsN": 0.33,
-        "tEphem": "2026-12-05T07:45:00Z",
-        "tisserandScore": 47,
-        "unc": 1.3,
-        "uncP1": 14.0,
-        "vInf": 8.8
+        "rmsN": 0.34,
+        "tEphem": "2026-12-05T20:30:00Z",
+        "tisserandScore": 1,
+        "unc": 0.04,
+        "uncP1": 0.46,
+        "vInf": 8.7
       }
     },
     {
-      "badges": [
-        "new"
-      ],
+      "badges": [],
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.2653,
-        "observability": 0.73,
+        "observability": 0.74,
         "pha": 0.0,
         "sparse": 0.6539,
-        "urgency": 0.5719
+        "urgency": 0.5619
       },
       "first_seen": "2026-12-05T07:44:57Z",
       "gate": 1.0,
@@ -2486,11 +2573,11 @@
       "objectName": "Sar3029",
       "raw": {
         "H": 26.5,
-        "Vmag": 20.7,
+        "Vmag": 20.6,
         "arc": 2.7,
         "caDist": 16.0,
-        "dec": "+32",
-        "elong": 170.0,
+        "dec": "+31",
+        "elong": 172.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-05T04:26:00Z",
@@ -2501,13 +2588,13 @@
         "objectName": "Sar3029",
         "phaScore": 0,
         "ra": "04:36",
-        "rate": 8.4,
+        "rate": 8.8,
         "rating": 0,
         "rmsN": 0.12,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 1,
-        "unc": 1.1,
-        "uncP1": 12.0,
+        "unc": 5.0,
+        "uncP1": 25.0,
         "vInf": 6.9
       }
     },
@@ -2521,10 +2608,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.8562,
-        "observability": 0.51,
+        "observability": 0.48,
         "pha": 0.0,
         "sparse": 0.9706,
-        "urgency": 0.7404
+        "urgency": 0.7344
       },
       "first_seen": "2026-12-03T07:18:03Z",
       "gate": 1.0,
@@ -2532,7 +2619,7 @@
       "objectName": "Spar012",
       "raw": {
         "H": 29.3,
-        "Vmag": 22.9,
+        "Vmag": 23.2,
         "arc": 0.31,
         "caDist": 0.27,
         "dec": "+02",
@@ -2546,14 +2633,14 @@
         "neoScore": 100,
         "objectName": "Spar012",
         "phaScore": 0,
-        "ra": "06:03",
-        "rate": 1.2,
+        "ra": "06:04",
+        "rate": 1.0,
         "rating": null,
         "rmsN": 0.49,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 42,
-        "unc": 440.0,
-        "uncP1": 600.0,
+        "unc": 530.0,
+        "uncP1": 690.0,
         "vInf": 13.3
       }
     },
@@ -2567,10 +2654,10 @@
       "closeness_source": "caDist",
       "factors": {
         "closeness": 0.4589,
-        "observability": 0.5278,
+        "observability": 0.5033,
         "pha": 0.0,
         "sparse": 1.0,
-        "urgency": 0.7186
+        "urgency": 0.7
       },
       "first_seen": "2026-12-02T02:26:50Z",
       "gate": 1.0,
@@ -2578,11 +2665,11 @@
       "objectName": "TKO000F",
       "raw": {
         "H": 26.1,
-        "Vmag": 22.1,
+        "Vmag": 22.3,
         "arc": 0.13,
         "caDist": 4.2,
-        "dec": "+47",
-        "elong": 121.0,
+        "dec": "+48",
+        "elong": 120.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-01T14:36:00Z",
@@ -2592,28 +2679,74 @@
         "neoScore": 100,
         "objectName": "TKO000F",
         "phaScore": 0,
-        "ra": "01:39",
-        "rate": 4.9,
+        "ra": "01:40",
+        "rate": 4.0,
         "rating": null,
         "rmsN": 0.02,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 36,
-        "unc": 1300.0,
-        "uncP1": 1500.0,
+        "unc": 1400.0,
+        "uncP1": 1400.0,
         "vInf": 24.4
       }
     },
     {
       "badges": [
-        "few_observations"
+        "orbit_uncertain",
+        "few_observations",
+        "new"
+      ],
+      "closeness_source": "caDist",
+      "factors": {
+        "closeness": 0.428,
+        "observability": 1.0,
+        "pha": 0.01,
+        "sparse": 0.9412,
+        "urgency": 0.9887
+      },
+      "first_seen": "2026-12-05T20:28:34Z",
+      "gate": 1.0,
+      "missing": [],
+      "objectName": "TKO000G",
+      "raw": {
+        "H": 24.2,
+        "Vmag": 15.9,
+        "arc": 0.13,
+        "caDist": 5.2,
+        "dec": "+24",
+        "elong": 176.0,
+        "geocentricScore": 0,
+        "ieoScore": 0,
+        "lastRun": "2026-12-05T17:31:00Z",
+        "moid": 0.007,
+        "nObs": 5,
+        "neo1kmScore": 0,
+        "neoScore": 100,
+        "objectName": "TKO000G",
+        "phaScore": 1,
+        "ra": "05:01",
+        "rate": 98.0,
+        "rating": null,
+        "rmsN": 0.06,
+        "tEphem": "2026-12-05T20:30:00Z",
+        "tisserandScore": 29,
+        "unc": 120.0,
+        "uncP1": 1100.0,
+        "vInf": 32.9
+      }
+    },
+    {
+      "badges": [
+        "few_observations",
+        "stale_scout_run"
       ],
       "closeness_source": "moid",
       "factors": {
         "closeness": 0.1883,
-        "observability": 0.5278,
+        "observability": 0.5233,
         "pha": 0.34,
         "sparse": 1.0,
-        "urgency": 0.3782
+        "urgency": 0.3873
       },
       "first_seen": "2026-12-04T20:50:18Z",
       "gate": 0.9,
@@ -2625,7 +2758,7 @@
         "arc": 0.16,
         "caDist": null,
         "dec": "+13",
-        "elong": 103.0,
+        "elong": 102.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-12-04T12:40:00Z",
@@ -2636,13 +2769,13 @@
         "objectName": "W023372",
         "phaScore": 34,
         "ra": "23:20",
-        "rate": 0.5,
+        "rate": 0.4,
         "rating": null,
         "rmsN": 0.09,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 48,
-        "unc": 19.0,
-        "uncP1": 24.0,
+        "unc": 22.0,
+        "uncP1": 27.0,
         "vInf": null
       }
     },
@@ -2656,7 +2789,7 @@
         "observability": 0.4,
         "pha": 0.0,
         "sparse": 0.0,
-        "urgency": 0.0
+        "urgency": 0.0375
       },
       "first_seen": "2026-11-18T07:28:14Z",
       "gate": 1.0,
@@ -2667,8 +2800,8 @@
         "Vmag": 24.2,
         "arc": 301.24,
         "caDist": 11.0,
-        "dec": "+36",
-        "elong": 158.0,
+        "dec": "+37",
+        "elong": 157.0,
         "geocentricScore": 0,
         "ieoScore": 0,
         "lastRun": "2026-11-30T08:02:00Z",
@@ -2679,19 +2812,19 @@
         "objectName": "XAbpwXA",
         "phaScore": 0,
         "ra": "03:25",
-        "rate": 0.8,
+        "rate": 0.7,
         "rating": 0,
         "rmsN": 0.64,
-        "tEphem": "2026-12-05T07:45:00Z",
+        "tEphem": "2026-12-05T20:30:00Z",
         "tisserandScore": 0,
         "unc": 0.03,
-        "uncP1": 0.03,
+        "uncP1": 0.04,
         "vInf": 13.4
       }
     }
   ],
   "schema_version": 1,
-  "scout_count": 62,
+  "scout_count": 65,
   "scout_version": "1.3",
   "source": "scout",
   "stop_fetching_after": "2027-02-28"
